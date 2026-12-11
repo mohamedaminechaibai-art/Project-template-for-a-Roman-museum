@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3 Sticky Background Slides</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Trigger animation after page loads
+  window.addEventListener('DOMContentLoaded', () => {
+    const text = document.querySelector('p');
+    text.classList.remove('opacity-0', 'scale-50');
+    text.classList.add('opacity-100', 'scale-100');
+  });
+</script>
+</head>
+<body class="m-0">
+  <div class="relative h-[750vh] w-full ">
+
+    <!-- SLIDE 1 -->
+    <div
+      style="background-image: url('imgs/1.jpg')"
+      class=" sticky top-0 h-screen relative flex flex-col items-center justify-center bg-cover bg-center bg-no-repeat">
+
+     <!--text effect-->
+      <div class=" flex justify-center items-center">
+        <h1 id="typewriter" class="text-4xl font-[DM Serif Text] italic"></h1><br>
+        
+      </div>
+
+      <script>
+      const words = ["Hello, People!", "Welcome to the Roman's museum  website!", "Where history comes alive! ", "Explore the wonders of ancient Rome!", "Discover the stories behind the artifacts!", "Join us on a journey through time!"];
+      let i = 0;
+      let j = 0;
+      let currentWord = "";
+      let isDeleting = false;
+
+      function type() {
+        currentWord = words[i];
+        if (isDeleting) {
+          document.getElementById("typewriter").textContent = currentWord.substring(0, j-1);
+          j--;
+          if (j == 0) {
+            isDeleting = false;
+            i++;
+            if (i == words.length) {
+              i = 0;
+            }
+          }
+          setTimeout(type, 20);
+        } else {
+          document.getElementById("typewriter").textContent = currentWord.substring(0, j+1);
+          j++;
+          if (j == currentWord.length) {
+            
+            isDeleting = true;
+          }
+          setTimeout(type, 200);
+        } 
+      }
+      type();
+      </script>
+      <!--end text effect-->
+      <div class="relative  text-center text-white">
+        <h2 class="text-4xl font-bold"></h2>
+      <p class="text-black   font-bold animate-pulse">Scrolle Down</p>
+      </div>
+      
+    
+
+        </div>
+
+    <!-- SLIDE 2 -->
+    <div
+      style="background-image: url('imgs/2.jpg')"
+      class=" sticky top-0 h-[130vh] relative flex flex-col items-center justify-center
+             bg-cover bg-center bg-no-repeat"
+    >
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div class="relative z-10 text-center text-white">
+        <h2 class="text-4xl font-bold"></h2>
+        <p class="mt-2">Keep Scrolling</p>
+      </div>
+      
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class=" sticky top-0 h-screen relative flex flex-col items-center justify-center
+             bg-cover bg-center bg-no-repeat">
+      <div class="absolute inset-0 bg-yellow-50 "></div>
+      <div class="relative z-10 text-center text-white">
+        <h2 class="text-4xl font-bold"> 333</h2>
+        <p class="mt-2">The End</p>
+      </div>
+    </div>
+
+
+    <!-- SLIDE 4 -->
+    <div class=" sticky top-0 h-screen relative flex flex-col items-center justify-center bg-cover bg-center bg-no-repeat">
+      <div class="absolute inset-0 bg-none ">
+        <img src="imgs/sun1.png" class="rounded h-96 top-1 right-5 box absolute"/>
+      </div>
+      <div class="relative z-10 text-center text-white">
+        <h2 class="text-4xl font-bold"></h2>
+        <p class="mt-2">Keep Scrolling</p>
+      </div>
+    </div>
+
+   <!-- SLIDE 5 -->
+ 
+    
+    <div
+      style="background-image: url('imgs/kyyy.png')"
+      class=" sticky top-0 h-screen relative flex flex-col items-center justify-center bg-cover bg-center bg-no-repeat">
+    
+      <div class="absolute inset-0 "></div>
+      <div class="relative z-10 text-center text-white">
+        <h2 class="text-4xl font-bold"></h2>
+        <p class="mt-2">Keep Scrolling</p>
+      </div>
+    </div>
+
+
+   <!-- SLIDE 6 -->
+    <div class=" sticky top-0 h-screen relative flex flex-col items-center justify-center bg-cover bg-center bg-no-repeat">
+
+      <div class="absolute inset-0 bg-none text-center top-24 ">
+        <div class="text-rotate-container relative h-32 flex items-center justify-center w-full max-w-4xl">
+          <div class="text-item text-5xl font-bold text-yellow-600">
+            The architect is <span class="  dm-serif-text-regular text-amber-900">art</span>
+          </div>
+        
+          <div class="text-itemm left-2 text-lg font-bold text-black">
+            <p>The Romans were master architects, known for their innovative use of arches, vaults, and domes.
+              </p>
+          </div>
+          <div class="text-itemm left-2 text-lg font-bold text-black top-20">
+            <p> They combined engineering skill with aesthetic design to create durable and impressive structures.
+              </p>
+          </div>
+          <div class="text-itemm left-2 text-lg font-bold text-black top-28">
+            <p>Their architectural principles influenced building techniques for centuries across the world.
+              </p>
+          </div>
+          
+        </div>
+
+    
+        <style>
+          @keyframes textRotate {
+            0%, 5% {
+              opacity: 0;
+              transform: translateY(20px);
+            }
+            10%, 25% {
+              opacity: 0.6;
+              transform: translateY(0);
+            }
+            30%, 100% {
+              opacity: 1;
+              transform: translateY(-100px);
+            }
+          }
+          @keyframes textRotatee {
+            0%, 5% {
+              opacity: 0;
+              transform: translateY(20px);
+            }
+            10%, 25% {
+              opacity: 0.7;
+              transform: translateY(0);
+            }
+            30%, 100% {
+              opacity: 1;
+              transform: translateY(-30px);
+            }
+          }
+          .text-item {
+            animation: textRotate 15s  linear;
+            position: absolute;
+            width: 100%;
+            text-align: center;
+            opacity: 0;
+          }
+          .text-itemm {
+            animation: textRotatee 15s  linear;
+            position: absolute;
+            width: 100%;
+            text-align: center;
+            opacity: 0;
+          }
+          .text-item:nth-child(1) { animation-delay: 0s; }
+          .text-itemm:nth-child(2) { animation-delay: 3s; }
+          .text-itemm:nth-child(3) { animation-delay: 5s; }
+          .text-itemm:nth-child(4) { animation-delay: 6500ms; }
+        </style>
+        <!--end text effect -->
+        <div class="relative z-10 text-center text-white">
+          <h2 class="text-4xl font-bold"></h2>
+          <p class="mt-2">Keep Scrolling</p>
+        </div>
+
+      </div>
+    </div>
+
+   <!-- SLIDE 7 -->
+    <div
+      class=" sticky top-0 h-screen relative flex flex-col items-center justify-center bg-cover bg-center bg-no-repeat">
+
+      <div class="absolute inset-0 bg-none text-center top-24">
+        <div class="text-center ">
+          <h1 class="font-serif text-4xl"> Famous landmarks  </h1>
+          <p> The Romans built iconic landmarks such as the <strong>Colosseum, Roman Forum, Pantheon, and aqueducts.</strong><br>
+            These structures showcased their engineering prowess and served as centers for entertainment, governance, and public utilities.<br>
+            Many of these landmarks remain as enduring symbols of Roman architectural achievement.<br>
+          </p>
+        </div>
+        <!-- Image placeholders -->
+        <img src="imgs/bizza.png" alt="bizza tao" class="rounded h-96 bottom-0 right-5 absolute">
+        <img src="imgs/Coliseum, It.png" id="Colosseum" alt="bizza tao" class="rounded h-96 w-1/3 bottom-0 left-0 absolute">
+        
+      </div>
+      <div class="relative z-10 text-center text-white">
+        <h2 class="text-4xl font-bold"></h2>
+        <a href="architect.html"><button class="bg-yellow-500 font-bold px-2 py-1 rounded-lg hover:bg-yellow-600 border-b-2 border-l-2 hover:border-none border-black hover:scale-y-100 hover:scale-x-100  ">see more</button></a>
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+</html>

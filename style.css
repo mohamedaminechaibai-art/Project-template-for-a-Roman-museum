@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.dm-serif-text-regular {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dm-serif-text-regular-italic {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.caesar-dressing-regular {
+  font-family: "Caesar Dressing", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+    .line1{ font-size: 1.8rem; }
+    .line2{ font-size: 1.6rem; }
+    .line3{ font-size: 1.4rem; }
+    .line4{ font-size: 1.2rem; }
+    .line5{ font-size: 1rem; }
+.box {
+  animation: spin 70s linear infinite;
+  transform-origin: center; 
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.boxx  {
+  animation: spinn 30s linear infinite;
+  transform-origin: center; 
+}
+@keyframes spinn {
+   0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(20deg); }
+  50%  { transform: rotate(0deg); }
+  75%  { transform: rotate(-20deg); }
+  100% { transform: rotate(0deg); }
+
+}
